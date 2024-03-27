@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework4
-Commit: 4d6b3b39f12fa00e40f69a52f1b5d9d3d49686a1
+Commit: b378e010427cef6a63060030fc699962f5fe37f3
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -12,7 +12,8 @@ Commit: 4d6b3b39f12fa00e40f69a52f1b5d9d3d49686a1
 |  |  | Inject and build validation tests | ❌ |
 |  | Strings processing binaries | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
-|  |  | Split string | ❌ |
+|  |  | Split string | ✅ |
+|  |  | Trim string | ❌ |
 
 # Encountered errors
 
@@ -65,14 +66,14 @@ gmake: *** [Makefile:146: all] Error 2
 </details>
 
 
-<details><summary><b>Homework 4 | Strings processing binaries | Split string</b></summary>
+<details><summary><b>Homework 4 | Strings processing binaries | Trim string</b></summary>
 
 
 **`Status code`** 13
 
 **`Input`**
 ```
-echo "hello world" | ./build/examples/split_strings
+echo "  hello world   " | ./build/examples/trim_strings
 ```
 
 **`Output mismatch`**
@@ -83,18 +84,18 @@ echo "hello world" | ./build/examples/split_strings
 
 @@ -1,3 +1,3 @@
 
- Example program that splits strings.
+ Example program that trims strings.
  Please enter a string:
--Your split string:'hello' 'world'
-+Your split string: 'hello' 'world'
+-Your trimmed string: hello world
++Your trimmed string: 'hello world'
 
 ```
 
 **`stdout`**
 ```
-Example program that splits strings.
+Example program that trims strings.
 Please enter a string:
-Your split string:'hello' 'world' 
+Your trimmed string: hello world
 
 ```
 
