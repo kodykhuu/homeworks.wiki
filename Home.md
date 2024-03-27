@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework4
-Commit: ad9758e05f670d988f51501150b00255f8136f68
+Commit: 4d47a7381c974a12c046b3fde8c42a748dbdfab0
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -27,14 +27,14 @@ Commit: ad9758e05f670d988f51501150b00255f8136f68
     2 | #include <no_strings_attached/string_split.h>
       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 compilation terminated.
+gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:76: validation_tests/CMakeFiles/validation_tests.dir/test_string_split.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
 /tmp/homework_checker/no_strings_attached_592dab5307321edc200a221db799e9f1/validation_tests/test_string_trim.cpp:2:10: fatal error: no_strings_attached/string_trim.h: No such file or directory
     2 | #include <no_strings_attached/string_trim.h>
       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:76: validation_tests/CMakeFiles/validation_tests.dir/test_string_split.cpp.o] Error 1
 compilation terminated.
-gmake[2]: *** Waiting for unfinished jobs....
 gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:90: validation_tests/CMakeFiles/validation_tests.dir/test_string_trim.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:1148: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
+gmake[1]: *** [CMakeFiles/Makefile2:1176: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
 gmake[1]: *** Waiting for unfinished jobs....
 gmake: *** [Makefile:146: all] Error 2
 
@@ -46,14 +46,16 @@ gmake: *** [Makefile:146: all] Error 2
 -- Configuring done (0.0s)
 -- Generating done (0.0s)
 -- Build files have been written to: /tmp/homework_checker/no_strings_attached_592dab5307321edc200a221db799e9f1/build
-[ 14%] Built target tools
-[ 23%] Built target gtest
-[ 33%] Built target split_strings
-[ 42%] Built target gtest_main
-[ 52%] Built target gmock
-[ 57%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/test_string_split.cpp.o
-[ 61%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/test_string_trim.cpp.o
-[ 71%] Built target gmock_main
+[ 13%] Built target tools
+[ 21%] Built target gtest
+[ 30%] Built target split_strings
+[ 39%] Built target trim_strings
+[ 47%] Built target gtest_main
+[ 56%] Built target gmock
+[ 60%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/test_string_split.cpp.o
+[ 69%] Built target gmock_main
+[ 73%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/test_string_trim.cpp.o
+[ 95%] Built target tests
 
 ```
 
@@ -79,12 +81,19 @@ echo "hello world" | ./build/examples/split_strings
 
 +++ Expected output
 
-@@ -1 +1,3 @@
+@@ -1,2 +1,3 @@
 
--
-+Example program that splits strings.
+ Example program that splits strings.
+-Please enter a string: Your split string: 'hello' 'world'
 +Please enter a string:
 +Your split string: 'hello' 'world'
+
+```
+
+**`stdout`**
+```
+Example program that splits strings.
+Please enter a string: Your split string: 'hello' 'world' 
 
 ```
 
