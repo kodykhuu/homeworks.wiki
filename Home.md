@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework4
-Commit: b378e010427cef6a63060030fc699962f5fe37f3
+Commit: e2a65a0ba48ab8950022c52393384d59f6821ccc
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -13,7 +13,7 @@ Commit: b378e010427cef6a63060030fc699962f5fe37f3
 |  | Strings processing binaries | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
 |  |  | Split string | ✅ |
-|  |  | Trim string | ❌ |
+|  |  | Trim string | ✅ |
 
 # Encountered errors
 
@@ -57,45 +57,6 @@ gmake: *** [Makefile:146: all] Error 2
 [ 69%] Built target gmock_main
 [ 73%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/test_string_trim.cpp.o
 [ 95%] Built target tests
-
-```
-
-
---------
-
-</details>
-
-
-<details><summary><b>Homework 4 | Strings processing binaries | Trim string</b></summary>
-
-
-**`Status code`** 13
-
-**`Input`**
-```
-echo "  hello world   " | ./build/examples/trim_strings
-```
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -1,3 +1,3 @@
-
- Example program that trims strings.
- Please enter a string:
--Your trimmed string: hello world
-+Your trimmed string: 'hello world'
-
-```
-
-**`stdout`**
-```
-Example program that trims strings.
-Please enter a string:
-Your trimmed string: hello world
 
 ```
 
