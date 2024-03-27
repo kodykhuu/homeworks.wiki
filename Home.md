@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework4
-Commit: 218410ce2dcfb5f691356ba32d9ee996cfe9193e
+Commit: 755bcfd111afb28e22efeaf89c5ff5730d7a4de4
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -81,8 +81,8 @@ gmake: *** [Makefile:146: all] Error 2
 [  9%] Building CXX object no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o
 [ 14%] Linking CXX static library libstring_trim.a
 [ 14%] Built target string_trim
-[ 19%] Linking CXX static library libstring_split.a
-[ 23%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[ 19%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[ 23%] Linking CXX static library libstring_split.a
 [ 23%] Built target string_split
 [ 28%] Building CXX object examples/CMakeFiles/split_strings.dir/split_strings.cpp.o
 [ 33%] Linking CXX executable split_strings
