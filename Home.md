@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework4
-Commit: e2a65a0ba48ab8950022c52393384d59f6821ccc
+Commit: 3cafb7fd998033bf33200c57726ec8045fdf3204
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -47,7 +47,7 @@ gmake: *** [Makefile:146: all] Error 2
 -- Configuring done (0.0s)
 -- Generating done (0.0s)
 -- Build files have been written to: /tmp/homework_checker/no_strings_attached_592dab5307321edc200a221db799e9f1/build
-[ 13%] Built target tools
+[ 13%] Built target no_strings_attached
 [ 21%] Built target gtest
 [ 30%] Built target split_strings
 [ 39%] Built target trim_strings
