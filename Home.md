@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework5
-Commit: 6d8ee15e98aecedd440cdf068659d4c3bab1ee03
+Commit: cb0397361fd284535705bda38f494e92eb9b1b91
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -39,20 +39,20 @@ Errors while running CTest
 Internal ctest changing into directory: /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/build
 Test project /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/build
       Start  2: Drawer.TestFixedDimensions
-      Start  4: Image.TestEmptyImage
- 1/18 Test  #2: Drawer.TestFixedDimensions .......................................   Passed    0.00 sec
       Start  1: Drawer.TestEmptyDimensions
- 2/18 Test  #4: Image.TestEmptyImage .............................................   Passed    0.00 sec
-      Start  6: Image.TestImageZeroCols
- 3/18 Test  #1: Drawer.TestEmptyDimensions .......................................   Passed    0.00 sec
+ 1/18 Test  #2: Drawer.TestFixedDimensions .......................................   Passed    0.00 sec
       Start  5: Image.TestImageZeroRows
- 4/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
-      Start  3: Drawer.TestFullDimensions
- 5/18 Test  #5: Image.TestImageZeroRows ..........................................   Passed    0.00 sec
+ 2/18 Test  #1: Drawer.TestEmptyDimensions .......................................   Passed    0.00 sec
+      Start  4: Image.TestEmptyImage
+ 3/18 Test  #5: Image.TestImageZeroRows ..........................................   Passed    0.00 sec
       Start  7: Image.TestImageNonEmpty
- 6/18 Test  #3: Drawer.TestFullDimensions ........................................   Passed    0.00 sec
+ 4/18 Test  #4: Image.TestEmptyImage .............................................   Passed    0.00 sec
+      Start  6: Image.TestImageZeroCols
+ 5/18 Test  #7: Image.TestImageNonEmpty ..........................................   Passed    0.00 sec
+      Start  3: Drawer.TestFullDimensions
+ 6/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
       Start  8: DrawerValidationTest.InitializeWithFixedSize
- 7/18 Test  #7: Image.TestImageNonEmpty ..........................................   Passed    0.00 sec
+ 7/18 Test  #3: Drawer.TestFullDimensions ........................................   Passed    0.00 sec
       Start  9: DrawerValidationTest.SetFromImage
  8/18 Test  #8: DrawerValidationTest.InitializeWithFixedSize .....................   Passed    0.00 sec
       Start 10: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage
@@ -66,7 +66,7 @@ Note: Google Test filter = DrawerValidationTest.SetFromImage
 /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/drawer_test.cpp:27: Failure
 Expected equality of these values:
   drawer.ToString()
-    Which is: ""
+    Which is: "4041"
   std::string{"\x1B[39m\x1B[40m \x1B[39m\x1B[49m"}
     Which is: "\x1B[39m\x1B[40m \x1B[39m\x1B[49m"
 
@@ -105,11 +105,12 @@ Note: Google Test filter = StbImageDataViewValidationTest.MoveConstructor
 [ RUN      ] StbImageDataViewValidationTest.MoveConstructor
 Loaded image of size: [6, 4] with 4 channels
 6 4
-6 4
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/stb_image_data_view_test.cpp:36: Failure
-Value of: image.empty()
-  Actual: false
-Expected: true
+0 0
+0 0
+/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/stb_image_data_view_test.cpp:37: Failure
+Value of: image_other.empty()
+  Actual: true
+Expected: false
 
 [  FAILED  ] StbImageDataViewValidationTest.MoveConstructor (0 ms)
 [----------] 1 test from StbImageDataViewValidationTest (0 ms total)
@@ -131,11 +132,12 @@ Note: Google Test filter = StbImageDataViewValidationTest.MoveAssignmentOperator
 [ RUN      ] StbImageDataViewValidationTest.MoveAssignmentOperator
 0 0
 Loaded image of size: [6, 4] with 4 channels
-6 4
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/stb_image_data_view_test.cpp:55: Failure
-Value of: image.empty()
-  Actual: false
-Expected: true
+0 0
+0 0
+/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/stb_image_data_view_test.cpp:56: Failure
+Value of: image_to_move_to.empty()
+  Actual: true
+Expected: false
 
 [  FAILED  ] StbImageDataViewValidationTest.MoveAssignmentOperator (0 ms)
 [----------] 1 test from StbImageDataViewValidationTest (0 ms total)
