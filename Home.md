@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework5
-Commit: cf1458992610e74ed276106976efc855960038c0
+Commit: 223d5072b82080b43e88ef3c1fca6e9f06fcef8f
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -19,92 +19,21 @@ Commit: cf1458992610e74ed276106976efc855960038c0
 |  |  | Build code | ✅ |
 |  |  | Run your tests | ✅ |
 |  |  | Inject and build validation tests | ✅ |
-|  |  | Run your and validation tests | ❌ |
+|  |  | Run your and validation tests | ✅ |
+|  |  | Pixelate an image | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 5 | Pixelator build | Run your and validation tests</b></summary>
+<details><summary><b>Homework 5 | Pixelator build | Pixelate an image</b></summary>
 
 
-**`Status code`** 8
+**`Status code`** 134
 
 **`stderr`**
 ```css
-Errors while running CTest
-
-```
-
-**`stdout`**
-```
-Internal ctest changing into directory: /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/build
-Test project /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/build
-      Start  2: Drawer.TestFixedDimensions
-      Start  4: Image.TestEmptyImage
- 1/18 Test  #2: Drawer.TestFixedDimensions .......................................   Passed    0.00 sec
-      Start  6: Image.TestImageZeroCols
- 2/18 Test  #4: Image.TestEmptyImage .............................................   Passed    0.00 sec
-      Start  1: Drawer.TestEmptyDimensions
- 3/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
-      Start  5: Image.TestImageZeroRows
- 4/18 Test  #1: Drawer.TestEmptyDimensions .......................................   Passed    0.00 sec
-      Start  3: Drawer.TestFullDimensions
- 5/18 Test  #5: Image.TestImageZeroRows ..........................................   Passed    0.00 sec
-      Start  7: Image.TestImageNonEmpty
- 6/18 Test  #3: Drawer.TestFullDimensions ........................................   Passed    0.00 sec
-      Start  8: DrawerValidationTest.InitializeWithFixedSize
- 7/18 Test  #7: Image.TestImageNonEmpty ..........................................   Passed    0.00 sec
-      Start  9: DrawerValidationTest.SetFromImage
- 8/18 Test  #8: DrawerValidationTest.InitializeWithFixedSize .....................   Passed    0.00 sec
-      Start 10: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage
- 9/18 Test  #9: DrawerValidationTest.SetFromImage ................................***Failed    0.00 sec
-Running main() from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/src/gtest_main.cc
-Note: Google Test filter = DrawerValidationTest.SetFromImage
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from DrawerValidationTest
-[ RUN      ] DrawerValidationTest.SetFromImage
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/drawer_test.cpp:27: Failure
-Expected equality of these values:
-  drawer.ToString()
-    Which is: "\\x1B[39m\\x1B[40m \\x1B[39m\\x1B[49m"
-  std::string{"\x1B[39m\x1B[40m \x1B[39m\x1B[49m"}
-    Which is: "\x1B[39m\x1B[40m \x1B[39m\x1B[49m"
-
-[  FAILED  ] DrawerValidationTest.SetFromImage (0 ms)
-[----------] 1 test from DrawerValidationTest (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 0 tests.
-[  FAILED  ] 1 test, listed below:
-[  FAILED  ] DrawerValidationTest.SetFromImage
-
- 1 FAILED TEST
-
-      Start 11: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize
-10/18 Test #10: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage ........   Passed    0.00 sec
-      Start 12: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor
-11/18 Test #11: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize ...........   Passed    0.00 sec
-      Start 13: ImageTest.AtMethodSetsAndReturnsCorrectColor
-12/18 Test #12: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor ...   Passed    0.00 sec
-      Start 14: ImageTest.CanBeConstructedByCopyingAnExistingImage
-13/18 Test #13: ImageTest.AtMethodSetsAndReturnsCorrectColor .....................   Passed    0.00 sec
-      Start 15: ImageTest.CanBeConstructedByMovingAnExistingImage
-14/18 Test #14: ImageTest.CanBeConstructedByCopyingAnExistingImage ...............   Passed    0.00 sec
-      Start 16: StbImageDataViewValidationTest.Initialization
-15/18 Test #15: ImageTest.CanBeConstructedByMovingAnExistingImage ................   Passed    0.00 sec
-      Start 17: StbImageDataViewValidationTest.MoveConstructor
-16/18 Test #16: StbImageDataViewValidationTest.Initialization ....................   Passed    0.00 sec
-      Start 18: StbImageDataViewValidationTest.MoveAssignmentOperator
-17/18 Test #17: StbImageDataViewValidationTest.MoveConstructor ...................   Passed    0.00 sec
-18/18 Test #18: StbImageDataViewValidationTest.MoveAssignmentOperator ............   Passed    0.00 sec
-
-94% tests passed, 1 tests failed out of 18
-
-Total Test time (real) =   0.02 sec
-
-The following tests FAILED:
-	  9 - DrawerValidationTest.SetFromImage (Failed)
+terminate called after throwing an instance of 'std::out_of_range'
+  what():  Out of range
+Aborted (core dumped)
 
 ```
 
