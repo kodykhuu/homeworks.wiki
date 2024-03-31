@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework5
-Commit: 815484fb94b8fd38af99cf7848abd3d52b671e23
+Commit: 68972969be161978b234913fa80a56a04f662ec3
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -41,14 +41,14 @@ Test project /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/bu
       Start  2: Drawer.TestFixedDimensions
       Start  1: Drawer.TestEmptyDimensions
  1/18 Test  #2: Drawer.TestFixedDimensions .......................................   Passed    0.00 sec
-      Start  4: Image.TestEmptyImage
- 2/18 Test  #1: Drawer.TestEmptyDimensions .......................................   Passed    0.00 sec
       Start  6: Image.TestImageZeroCols
- 3/18 Test  #4: Image.TestEmptyImage .............................................   Passed    0.00 sec
+ 2/18 Test  #1: Drawer.TestEmptyDimensions .......................................   Passed    0.00 sec
+      Start  4: Image.TestEmptyImage
+ 3/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
       Start  5: Image.TestImageZeroRows
- 4/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
+ 4/18 Test  #4: Image.TestEmptyImage .............................................   Passed    0.01 sec
       Start  3: Drawer.TestFullDimensions
- 5/18 Test  #5: Image.TestImageZeroRows ..........................................   Passed    0.00 sec
+ 5/18 Test  #5: Image.TestImageZeroRows ..........................................   Passed    0.01 sec
       Start  7: Image.TestImageNonEmpty
  6/18 Test  #3: Drawer.TestFullDimensions ........................................   Passed    0.00 sec
       Start  8: DrawerValidationTest.InitializeWithFixedSize
@@ -147,7 +147,7 @@ Expected: true
 
 83% tests passed, 3 tests failed out of 18
 
-Total Test time (real) =   0.02 sec
+Total Test time (real) =   0.03 sec
 
 The following tests FAILED:
 	  9 - DrawerValidationTest.SetFromImage (Failed)
