@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework5
-Commit: 59090fd7a94cb6af5c4d3165f7091c0fd18bdbb2
+Commit: 2a894d60908615807c882a51f27e70b66fe812d8
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -43,16 +43,16 @@ Test project /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/bu
  1/18 Test  #2: Drawer.TestFixedDimensions .......................................   Passed    0.00 sec
       Start  4: Image.TestEmptyImage
  2/18 Test  #1: Drawer.TestEmptyDimensions .......................................   Passed    0.00 sec
-      Start  6: Image.TestImageZeroCols
- 3/18 Test  #4: Image.TestEmptyImage .............................................   Passed    0.00 sec
       Start  5: Image.TestImageZeroRows
- 4/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
-      Start  3: Drawer.TestFullDimensions
- 5/18 Test  #5: Image.TestImageZeroRows ..........................................   Passed    0.00 sec
+ 3/18 Test  #4: Image.TestEmptyImage .............................................   Passed    0.00 sec
+      Start  6: Image.TestImageZeroCols
+ 4/18 Test  #5: Image.TestImageZeroRows ..........................................   Passed    0.00 sec
       Start  7: Image.TestImageNonEmpty
- 6/18 Test  #3: Drawer.TestFullDimensions ........................................   Passed    0.00 sec
+ 5/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
+      Start  3: Drawer.TestFullDimensions
+ 6/18 Test  #7: Image.TestImageNonEmpty ..........................................   Passed    0.00 sec
       Start  8: DrawerValidationTest.InitializeWithFixedSize
- 7/18 Test  #7: Image.TestImageNonEmpty ..........................................   Passed    0.00 sec
+ 7/18 Test  #3: Drawer.TestFullDimensions ........................................   Passed    0.00 sec
       Start  9: DrawerValidationTest.SetFromImage
  8/18 Test  #8: DrawerValidationTest.InitializeWithFixedSize .....................   Passed    0.00 sec
       Start 10: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage
@@ -96,73 +96,15 @@ Expected equality of these values:
       Start 17: StbImageDataViewValidationTest.MoveConstructor
 16/18 Test #16: StbImageDataViewValidationTest.Initialization ....................   Passed    0.00 sec
       Start 18: StbImageDataViewValidationTest.MoveAssignmentOperator
-17/18 Test #17: StbImageDataViewValidationTest.MoveConstructor ...................***Failed    0.00 sec
-Running main() from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/src/gtest_main.cc
-Note: Google Test filter = StbImageDataViewValidationTest.MoveConstructor
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from StbImageDataViewValidationTest
-[ RUN      ] StbImageDataViewValidationTest.MoveConstructor
-Loaded image of size: [6, 4] with 4 channels
-6 4
-0 0
-6 4
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/stb_image_data_view_test.cpp:45: Failure
-Expected equality of these values:
-  image_other.at(3, 0)
-    Which is: 4-byte object <01-00 00-00>
-  kWhite
-    Which is: 4-byte object <01-0F FF-FF>
+17/18 Test #17: StbImageDataViewValidationTest.MoveConstructor ...................   Passed    0.00 sec
+18/18 Test #18: StbImageDataViewValidationTest.MoveAssignmentOperator ............   Passed    0.00 sec
 
-[  FAILED  ] StbImageDataViewValidationTest.MoveConstructor (0 ms)
-[----------] 1 test from StbImageDataViewValidationTest (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 0 tests.
-[  FAILED  ] 1 test, listed below:
-[  FAILED  ] StbImageDataViewValidationTest.MoveConstructor
-
- 1 FAILED TEST
-
-18/18 Test #18: StbImageDataViewValidationTest.MoveAssignmentOperator ............***Failed    0.00 sec
-Running main() from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/src/gtest_main.cc
-Note: Google Test filter = StbImageDataViewValidationTest.MoveAssignmentOperator
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from StbImageDataViewValidationTest
-[ RUN      ] StbImageDataViewValidationTest.MoveAssignmentOperator
-0 0
-Loaded image of size: [6, 4] with 4 channels
-0 0
-6 4
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/stb_image_data_view_test.cpp:65: Failure
-Expected equality of these values:
-  image_to_move_to.at(3, 0)
-    Which is: 4-byte object <01-00 00-00>
-  kWhite
-    Which is: 4-byte object <01-0F FF-FF>
-
-[  FAILED  ] StbImageDataViewValidationTest.MoveAssignmentOperator (0 ms)
-[----------] 1 test from StbImageDataViewValidationTest (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 0 tests.
-[  FAILED  ] 1 test, listed below:
-[  FAILED  ] StbImageDataViewValidationTest.MoveAssignmentOperator
-
- 1 FAILED TEST
-
-
-83% tests passed, 3 tests failed out of 18
+94% tests passed, 1 tests failed out of 18
 
 Total Test time (real) =   0.02 sec
 
 The following tests FAILED:
 	  9 - DrawerValidationTest.SetFromImage (Failed)
-	 17 - StbImageDataViewValidationTest.MoveConstructor (Failed)
-	 18 - StbImageDataViewValidationTest.MoveAssignmentOperator (Failed)
 
 ```
 
