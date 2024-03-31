@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework5
-Commit: 00f0d02c043615ba34aed9b344d470a1b716049b
+Commit: 6d8ee15e98aecedd440cdf068659d4c3bab1ee03
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -41,18 +41,18 @@ Test project /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/bu
       Start  2: Drawer.TestFixedDimensions
       Start  4: Image.TestEmptyImage
  1/18 Test  #2: Drawer.TestFixedDimensions .......................................   Passed    0.00 sec
-      Start  6: Image.TestImageZeroCols
- 2/18 Test  #4: Image.TestEmptyImage .............................................   Passed    0.00 sec
       Start  1: Drawer.TestEmptyDimensions
- 3/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
+ 2/18 Test  #4: Image.TestEmptyImage .............................................   Passed    0.00 sec
+      Start  6: Image.TestImageZeroCols
+ 3/18 Test  #1: Drawer.TestEmptyDimensions .......................................   Passed    0.00 sec
       Start  5: Image.TestImageZeroRows
- 4/18 Test  #1: Drawer.TestEmptyDimensions .......................................   Passed    0.00 sec
-      Start  7: Image.TestImageNonEmpty
- 5/18 Test  #5: Image.TestImageZeroRows ..........................................   Passed    0.00 sec
+ 4/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
       Start  3: Drawer.TestFullDimensions
- 6/18 Test  #7: Image.TestImageNonEmpty ..........................................   Passed    0.00 sec
+ 5/18 Test  #5: Image.TestImageZeroRows ..........................................   Passed    0.00 sec
+      Start  7: Image.TestImageNonEmpty
+ 6/18 Test  #3: Drawer.TestFullDimensions ........................................   Passed    0.00 sec
       Start  8: DrawerValidationTest.InitializeWithFixedSize
- 7/18 Test  #3: Drawer.TestFullDimensions ........................................   Passed    0.00 sec
+ 7/18 Test  #7: Image.TestImageNonEmpty ..........................................   Passed    0.00 sec
       Start  9: DrawerValidationTest.SetFromImage
  8/18 Test  #8: DrawerValidationTest.InitializeWithFixedSize .....................   Passed    0.00 sec
       Start 10: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage
@@ -104,6 +104,8 @@ Note: Google Test filter = StbImageDataViewValidationTest.MoveConstructor
 [----------] 1 test from StbImageDataViewValidationTest
 [ RUN      ] StbImageDataViewValidationTest.MoveConstructor
 Loaded image of size: [6, 4] with 4 channels
+6 4
+6 4
 /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/stb_image_data_view_test.cpp:36: Failure
 Value of: image.empty()
   Actual: false
@@ -127,7 +129,9 @@ Note: Google Test filter = StbImageDataViewValidationTest.MoveAssignmentOperator
 [----------] Global test environment set-up.
 [----------] 1 test from StbImageDataViewValidationTest
 [ RUN      ] StbImageDataViewValidationTest.MoveAssignmentOperator
+0 0
 Loaded image of size: [6, 4] with 4 channels
+6 4
 /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/stb_image_data_view_test.cpp:55: Failure
 Value of: image.empty()
   Actual: false
