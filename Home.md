@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework5
-Commit: 27a750e6b340219a44e0c6a592bf1e544eb6ae42
+Commit: 113711ef2990c5467510a2eb23a81e4078b547b3
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -18,230 +18,86 @@ Commit: 27a750e6b340219a44e0c6a592bf1e544eb6ae42
 | Homework 5 | Pixelator build | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
 |  |  | Run your tests | ✅ |
-|  |  | Inject and build validation tests | ✅ |
-|  |  | Run your and validation tests | ❌ |
+|  |  | Inject and build validation tests | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 5 | Pixelator build | Run your and validation tests</b></summary>
+<details><summary><b>Homework 5 | Pixelator build | Inject and build validation tests</b></summary>
 
 
-**`Status code`** 8
+**`Status code`** 2
 
 **`stderr`**
 ```css
-Errors while running CTest
+In file included from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/include/gtest/gtest.h:71,
+                 from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:4:
+/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp: In member function ‘virtual void ImageValidationTest_ImageCreatedWithSizeHasCorrectDefaultColor_Test::TestBody()’:
+/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:35:25: error: passing ‘const pixelator::Image’ as ‘this’ argument discards qualifiers [-fpermissive]
+   35 |       EXPECT_EQ(image.at(row, col), ftxui::Color{});
+      |                 ~~~~~~~~^~~~~~~~~~
+In file included from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:1:
+/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/pixelator/image.hpp:38:17: note:   in call to ‘ftxui::Color& pixelator::Image::at(int, int)’
+   38 |   ftxui::Color& at(int row, int col) {
+      |                 ^~
+In file included from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/include/gtest/gtest.h:71,
+                 from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:4:
+/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp: In member function ‘virtual void ImageTest_CanBeConstructedByCopyingAnExistingImage_Test::TestBody()’:
+/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:52:26: error: passing ‘const pixelator::Image’ as ‘this’ argument discards qualifiers [-fpermissive]
+   52 |   EXPECT_EQ(image_copy.at(0, 0), ftxui::Color::Red);
+      |             ~~~~~~~~~~~~~^~~~~~
+In file included from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:1:
+/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/pixelator/image.hpp:38:17: note:   in call to ‘ftxui::Color& pixelator::Image::at(int, int)’
+   38 |   ftxui::Color& at(int row, int col) {
+      |                 ^~
+In file included from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/include/gtest/gtest.h:71,
+                 from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:4:
+/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp: In member function ‘virtual void ImageTest_CanBeConstructedByMovingAnExistingImage_Test::TestBody()’:
+/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:61:26: error: passing ‘const pixelator::Image’ as ‘this’ argument discards qualifiers [-fpermissive]
+   61 |   EXPECT_EQ(image_copy.at(0, 0), ftxui::Color::Red);
+      |             ~~~~~~~~~~~~~^~~~~~
+In file included from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:1:
+/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/pixelator/image.hpp:38:17: note:   in call to ‘ftxui::Color& pixelator::Image::at(int, int)’
+   38 |   ftxui::Color& at(int row, int col) {
+      |                 ^~
+gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:90: validation_tests/CMakeFiles/validation_tests.dir/image_test.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:1374: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
+gmake: *** [Makefile:166: all] Error 2
 
 ```
 
 **`stdout`**
 ```
-Internal ctest changing into directory: /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/build
-Test project /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/build
-      Start  4: Image.TestEmptyImage
-      Start  2: Drawer.TestFixedDimensions
- 1/18 Test  #4: Image.TestEmptyImage .............................................   Passed    0.00 sec
-      Start  5: Image.TestImageZeroRows
- 2/18 Test  #2: Drawer.TestFixedDimensions .......................................   Passed    0.00 sec
-      Start  1: Drawer.TestEmptyDimensions
- 3/18 Test  #5: Image.TestImageZeroRows ..........................................   Passed    0.00 sec
-      Start  6: Image.TestImageZeroCols
- 4/18 Test  #1: Drawer.TestEmptyDimensions .......................................   Passed    0.00 sec
-      Start  3: Drawer.TestFullDimensions
- 5/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
-      Start  7: Image.TestImageNonEmpty
- 6/18 Test  #3: Drawer.TestFullDimensions ........................................   Passed    0.00 sec
-      Start  8: DrawerValidationTest.InitializeWithFixedSize
- 7/18 Test  #7: Image.TestImageNonEmpty ..........................................   Passed    0.00 sec
-      Start  9: DrawerValidationTest.SetFromImage
- 8/18 Test  #8: DrawerValidationTest.InitializeWithFixedSize .....................   Passed    0.00 sec
-      Start 10: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage
- 9/18 Test  #9: DrawerValidationTest.SetFromImage ................................***Failed    0.00 sec
-Running main() from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/src/gtest_main.cc
-Note: Google Test filter = DrawerValidationTest.SetFromImage
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from DrawerValidationTest
-[ RUN      ] DrawerValidationTest.SetFromImage
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/drawer_test.cpp:27: Failure
-Expected equality of these values:
-  drawer.ToString()
-    Which is: ""
-  std::string{"\x1B[39m\x1B[40m \x1B[39m\x1B[49m"}
-    Which is: "\x1B[39m\x1B[40m \x1B[39m\x1B[49m"
-
-[  FAILED  ] DrawerValidationTest.SetFromImage (0 ms)
-[----------] 1 test from DrawerValidationTest (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 0 tests.
-[  FAILED  ] 1 test, listed below:
-[  FAILED  ] DrawerValidationTest.SetFromImage
-
- 1 FAILED TEST
-
-      Start 11: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize
-10/18 Test #10: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage ........   Passed    0.00 sec
-      Start 12: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor
-11/18 Test #11: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize ...........   Passed    0.00 sec
-      Start 13: ImageTest.AtMethodSetsAndReturnsCorrectColor
-12/18 Test #12: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor ...   Passed    0.00 sec
-      Start 14: ImageTest.CanBeConstructedByCopyingAnExistingImage
-13/18 Test #13: ImageTest.AtMethodSetsAndReturnsCorrectColor .....................***Failed    0.00 sec
-Running main() from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/src/gtest_main.cc
-Note: Google Test filter = ImageTest.AtMethodSetsAndReturnsCorrectColor
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from ImageTest
-[ RUN      ] ImageTest.AtMethodSetsAndReturnsCorrectColor
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:43: Failure
-Expected equality of these values:
-  image.at(0, 0)
-    Which is: 4-byte object <00-00 00-00>
-  ftxui::Color::Red
-    Which is: 
-
-[  FAILED  ] ImageTest.AtMethodSetsAndReturnsCorrectColor (0 ms)
-[----------] 1 test from ImageTest (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 0 tests.
-[  FAILED  ] 1 test, listed below:
-[  FAILED  ] ImageTest.AtMethodSetsAndReturnsCorrectColor
-
- 1 FAILED TEST
-
-      Start 15: ImageTest.CanBeConstructedByMovingAnExistingImage
-14/18 Test #14: ImageTest.CanBeConstructedByCopyingAnExistingImage ...............***Failed    0.00 sec
-Running main() from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/src/gtest_main.cc
-Note: Google Test filter = ImageTest.CanBeConstructedByCopyingAnExistingImage
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from ImageTest
-[ RUN      ] ImageTest.CanBeConstructedByCopyingAnExistingImage
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:49: Failure
-Expected equality of these values:
-  image.at(0, 0)
-    Which is: 4-byte object <00-00 00-00>
-  ftxui::Color::Red
-    Which is: 
-
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:52: Failure
-Expected equality of these values:
-  image_copy.at(0, 0)
-    Which is: 4-byte object <00-00 00-00>
-  ftxui::Color::Red
-    Which is: 
-
-[  FAILED  ] ImageTest.CanBeConstructedByCopyingAnExistingImage (0 ms)
-[----------] 1 test from ImageTest (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 0 tests.
-[  FAILED  ] 1 test, listed below:
-[  FAILED  ] ImageTest.CanBeConstructedByCopyingAnExistingImage
-
- 1 FAILED TEST
-
-      Start 16: StbImageDataViewValidationTest.Initialization
-15/18 Test #15: ImageTest.CanBeConstructedByMovingAnExistingImage ................***Failed    0.00 sec
-Running main() from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/src/gtest_main.cc
-Note: Google Test filter = ImageTest.CanBeConstructedByMovingAnExistingImage
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from ImageTest
-[ RUN      ] ImageTest.CanBeConstructedByMovingAnExistingImage
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:58: Failure
-Expected equality of these values:
-  image.at(0, 0)
-    Which is: 4-byte object <00-00 00-00>
-  ftxui::Color::Red
-    Which is: 
-
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/image_test.cpp:61: Failure
-Expected equality of these values:
-  image_copy.at(0, 0)
-    Which is: 4-byte object <00-00 00-00>
-  ftxui::Color::Red
-    Which is: 
-
-[  FAILED  ] ImageTest.CanBeConstructedByMovingAnExistingImage (0 ms)
-[----------] 1 test from ImageTest (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 0 tests.
-[  FAILED  ] 1 test, listed below:
-[  FAILED  ] ImageTest.CanBeConstructedByMovingAnExistingImage
-
- 1 FAILED TEST
-
-      Start 17: StbImageDataViewValidationTest.MoveConstructor
-16/18 Test #16: StbImageDataViewValidationTest.Initialization ....................   Passed    0.00 sec
-      Start 18: StbImageDataViewValidationTest.MoveAssignmentOperator
-17/18 Test #17: StbImageDataViewValidationTest.MoveConstructor ...................***Failed    0.00 sec
-Running main() from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/src/gtest_main.cc
-Note: Google Test filter = StbImageDataViewValidationTest.MoveConstructor
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from StbImageDataViewValidationTest
-[ RUN      ] StbImageDataViewValidationTest.MoveConstructor
-Loaded image of size: [6, 4] with 4 channels
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/stb_image_data_view_test.cpp:36: Failure
-Value of: image.empty()
-  Actual: false
-Expected: true
-
-[  FAILED  ] StbImageDataViewValidationTest.MoveConstructor (0 ms)
-[----------] 1 test from StbImageDataViewValidationTest (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 0 tests.
-[  FAILED  ] 1 test, listed below:
-[  FAILED  ] StbImageDataViewValidationTest.MoveConstructor
-
- 1 FAILED TEST
-
-18/18 Test #18: StbImageDataViewValidationTest.MoveAssignmentOperator ............***Failed    0.00 sec
-Running main() from /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/external/googletest/googletest/src/gtest_main.cc
-Note: Google Test filter = StbImageDataViewValidationTest.MoveAssignmentOperator
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from StbImageDataViewValidationTest
-[ RUN      ] StbImageDataViewValidationTest.MoveAssignmentOperator
-Loaded image of size: [6, 4] with 4 channels
-/tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/stb_image_data_view_test.cpp:55: Failure
-Value of: image.empty()
-  Actual: false
-Expected: true
-
-[  FAILED  ] StbImageDataViewValidationTest.MoveAssignmentOperator (0 ms)
-[----------] 1 test from StbImageDataViewValidationTest (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 0 tests.
-[  FAILED  ] 1 test, listed below:
-[  FAILED  ] StbImageDataViewValidationTest.MoveAssignmentOperator
-
- 1 FAILED TEST
-
-
-67% tests passed, 6 tests failed out of 18
-
-Total Test time (real) =   0.02 sec
-
-The following tests FAILED:
-	  9 - DrawerValidationTest.SetFromImage (Failed)
-	 13 - ImageTest.AtMethodSetsAndReturnsCorrectColor (Failed)
-	 14 - ImageTest.CanBeConstructedByCopyingAnExistingImage (Failed)
-	 15 - ImageTest.CanBeConstructedByMovingAnExistingImage (Failed)
-	 17 - StbImageDataViewValidationTest.MoveConstructor (Failed)
-	 18 - StbImageDataViewValidationTest.MoveAssignmentOperator (Failed)
+-- CMAKE_BUILD_TYPE: Release
+-- ┌─ FTXUI options ─────────────────────
+-- │ FTXUI_ENABLE_INSTALL     : ON
+-- │ FTXUI_BUILD_EXAMPLES     : OFF
+-- │ FTXUI_QUIET              : OFF
+-- │ FTXUI_BUILD_DOCS         : OFF
+-- │ FTXUI_BUILD_TESTS        : OFF
+-- │ FTXUI_BUILD_TESTS_FUZZER : OFF
+-- │ FTXUI_ENABLE_COVERAGE    : OFF
+-- │ FTXUI_DEV_WARNINGS       : OFF
+-- │ FTXUI_CLANG_TIDY         : OFF
+-- └─────────────────────────────────────
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/build
+[  2%] Built target gtest
+[  9%] Built target screen
+[ 11%] Built target gtest_main
+[ 12%] Built target gmock
+[ 14%] Built target stb_image_data_view
+[ 16%] Built target image
+[ 18%] Built target pixelate_image
+[ 20%] Built target drawer
+[ 59%] Built target dom
+[ 61%] Built target pixelate
+[ 70%] Built target tests
+[ 72%] Built target gmock_main
+[ 73%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o
+[ 97%] Built target component
+[ 98%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/image_test.cpp.o
 
 ```
 
