@@ -1,7 +1,7 @@
 ```
 Author: kodykhuu
 Branch: homework5
-Commit: debad8e5b52932ce1f9d199380d6b28feaf14d76
+Commit: 815484fb94b8fd38af99cf7848abd3d52b671e23
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -39,14 +39,14 @@ Errors while running CTest
 Internal ctest changing into directory: /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/build
 Test project /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/build
       Start  2: Drawer.TestFixedDimensions
-      Start  6: Image.TestImageZeroCols
+      Start  1: Drawer.TestEmptyDimensions
  1/18 Test  #2: Drawer.TestFixedDimensions .......................................   Passed    0.00 sec
       Start  4: Image.TestEmptyImage
- 2/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
-      Start  1: Drawer.TestEmptyDimensions
+ 2/18 Test  #1: Drawer.TestEmptyDimensions .......................................   Passed    0.00 sec
+      Start  6: Image.TestImageZeroCols
  3/18 Test  #4: Image.TestEmptyImage .............................................   Passed    0.00 sec
       Start  5: Image.TestImageZeroRows
- 4/18 Test  #1: Drawer.TestEmptyDimensions .......................................   Passed    0.00 sec
+ 4/18 Test  #6: Image.TestImageZeroCols ..........................................   Passed    0.00 sec
       Start  3: Drawer.TestFullDimensions
  5/18 Test  #5: Image.TestImageZeroRows ..........................................   Passed    0.00 sec
       Start  7: Image.TestImageNonEmpty
